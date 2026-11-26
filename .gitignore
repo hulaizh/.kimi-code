@@ -38,6 +38,7 @@ config.toml
 /mcp.json.*
 
 # Runtime and cached state
+/.qt/
 bin/
 cache/
 file-history/
