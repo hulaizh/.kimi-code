@@ -31,27 +31,34 @@ teaching/**
 /ai-finance-skills-workspace/
 /docs/
 
-# Local configuration backups
+# Local configuration and backups
 config.toml
-config.toml.*.bak
+/config.toml.*
+/mcp.json
+/mcp.json.*
 
 # Runtime and cached state
 bin/
 cache/
 file-history/
+/image-upload-cache/
 locks/
 logs/
 sessions/
 telemetry/
 updates/
 user-history/
+/tmp/
+/temp/
 
 # Machine-local workspace state
 /shell/
 /tui.toml
 session_index.jsonl
 workspace-trust/
-workspaces.json
+/workspaces.json*
+/projects.json*
+/.projects-write-lock
 region
 
 # Locally installed plugins
@@ -211,6 +218,7 @@ activemq-data/
 
 # Environments
 .env
+.env.*
 .envrc
 .venv
 env/
