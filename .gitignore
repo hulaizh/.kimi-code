@@ -41,6 +41,7 @@ config.toml
 /.qt/
 bin/
 cache/
+database/
 file-history/
 /image-upload-cache/
 locks/
